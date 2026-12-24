@@ -43,3 +43,4 @@ The core domain consists of five primary entities:
 | `GET` | `/api/communities` | Query: `?search=<term>` (optional) | `200 OK` — Array of `Community` objects | — | Lists all communities, or filters by case-insensitive name match. |
 | `GET` | `/api/communities/:id` | Param: `id` (string) | `200 OK` — Single `Community` object | `404 Not Found` | Retrieves a single community by its unique ID. |
 | `POST` | `/api/communities` | Body: `{ name, description, type }` | `201 Created` — Created `Community` object | `400 Bad Request` | Creates a new community and stores it in memory. |
+
